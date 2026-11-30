@@ -1,0 +1,13 @@
+build/
+*.o
+*.out
+*.exe
+a.out
+test
+output*.txt
+*.pdf
+*.zip
+*.7z
+.vscode/
+.DS_Store
+sensor-buffers/data/largedata.txt
